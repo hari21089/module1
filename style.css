@@ -1,0 +1,79 @@
+/*  Background design */
+   body {
+     background-image: url("https://media.istockphoto.com/id/2152774804/vector/black-background-3d-abstract-architecture-wallpaper-geometry-cover-wavy-texture-ripple.jpg?s=612x612&w=0&k=20&c=LAx8Zkb0B1Ti34hpnm3YFe0E8sH_v5JR62zoFf27blw=");
+     background-repeat: no-repeat;
+     background-size: cover;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 20px;
+      color: white;
+    }
+    .hari{
+        background-image: transparent;
+        border: 2px solid black;
+        backdrop-filter: blur(8px);
+        animation: hari;
+        animation-duration: 3s;
+    }
+    @keyframes hari{
+        from{
+           transform: translateX(-800px);
+        }
+    }
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+      z-index: 0;
+    }
+
+    .signup-card {
+      position: relative;
+      z-index: 1;
+      background: transparent;
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+      padding: 32px;
+      width: 100%;
+      max-width: 480px;
+    }
+
+    .signup-card h3 {
+       text-align:center; 
+       color:#007bff; 
+       margin-bottom:20px;
+       }
+    .btn-primary {
+       background:#007bff;
+        border:none; 
+      }
+    .alert { 
+      display:none; 
+      text-align:center;
+      margin-bottom: 12px;
+    }
+    .input-group{
+        margin: 20px 0 ;
+        position: relative;
+    }
+    .input-group label{
+        position: absolute;
+        transform: translateY(-50%);
+        top: 50%;
+        left: 15px;
+        font-size: 16px;
+        pointer-events: none;
+        color: rgb(218, 223, 223);
+        padding: 0 5px;
+        transition: .5s;
+    }
+     .input-group input:focus~label,
+     .input-group input:valid~label{
+        top: 0;
+        background: black;
+        font-size: 14px;
+     }
